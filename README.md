@@ -7,6 +7,25 @@ La estructura del proyecto ya está armada y todos los endpoints existen, pero q
 
 ---
 
+# Objetivo de la prueba técnica
+
+El objetivo de esta prueba es que completes la lógica interna de los endpoints del módulo Expenses, implementando:
+
+- Listado de gastos
+
+- Creación de nuevos gastos
+
+- Actualización parcial
+
+- Eliminación
+
+- Cálculo del resumen general (opcional)
+
+El repositorio ya incluye toda la estructura armada (modelo, rutas, vistas y serializadores).
+Tu tarea es finalizar los endpoints usando Django ORM y Django REST Framework, asegurando que funcionen correctamente con el frontend.
+
+---
+
 # Requisitos
 
 Para correr este proyecto necesitás:
